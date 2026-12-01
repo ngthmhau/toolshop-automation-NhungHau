@@ -65,4 +65,4 @@ Xem [báo cáo lỗi BUGGY](docs/BUG_REPORT.md). Mỗi lỗi cần bước tái 
 
 | Test | Công cụ | AI viết gì | Sai ở đâu | Em sửa thành | Commit |
 |---|---|---|---|---|---|
-| Chờ ghi sau khi hoàn thành hai commit theo yêu cầu | | | | | |
+| `test_contact_without_subject_shows_error` | ChatGPT | Tạo test gửi biểu mẫu liên hệ thiếu Subject | Chỉ kiểm lỗi đầu tiên có hiển thị, nên một lỗi khác cũng làm test xanh | Kiểm đúng nội dung `Subject is required` qua page object | Bản AI `164cc5c`, bản sửa ở commit kế tiếp |
