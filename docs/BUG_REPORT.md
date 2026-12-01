@@ -14,9 +14,9 @@ Với mỗi lỗi, ghi mã BUG-001, BUG-002... và đầy đủ các mục sau.
 - Chức năng:
 - Môi trường và lượt CI:
 - Bước tái hiện:
-  1. 
-  2. 
-  3. 
+  1. Bước đầu.
+  2. Thao tác gây lỗi.
+  3. Quan sát kết quả.
 - Kết quả mong đợi:
 - Kết quả thực tế:
 - Test phát hiện:
