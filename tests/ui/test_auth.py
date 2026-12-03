@@ -10,6 +10,16 @@ from pages.login_page import LoginPage
 # ---------------------------------------------------------------- B1.1 (together with the teacher)
 @pytest.mark.smoke
 @pytest.mark.ui
+
+def test_login_unknown_email_shows_invalid_credentials(page):
+    """Goal: invalid credentials are rejected.
+    Precondition: an e-mail with no account. NEVER a shared account: Toolshop counts failed
+    logins (failed_login_attempts) and can lock it for the whole class.
+    Expected: 'Invalid email or password' and the URL still ends with /auth/login."""
+    login = LoginPage(page).open().login("nobody-here@example.com", "Wrong-Password-123")
+    expect(login.error).to_contain_text("Invalid email or password")
+    expect(page).to_have_url(re.compile(r"/auth/login$"))
+
 def test_login_empty_form_shows_required_errors(page):
     """Goal: client-side validation.
     Precondition: none.
