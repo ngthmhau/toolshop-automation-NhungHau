@@ -12,10 +12,10 @@
 
 ## Phân công
 
-| Thành viên | Phần việc trong repo |
-|---|---|
-| Nhung | Test API, UI và các thay đổi trong Sprint 2 |
-| Hậu | Framework, smoke test, BDD, CI và phần Sprint cuối |
+| Thành viên | GitHub account | Phần việc trong repo |
+|---|---|---|
+| Nhung | https://github.com/nhungdth136/ | Test API, UI và các thay đổi trong Sprint 2 |
+| Hậu | https://github.com/ngthmhau | Framework, smoke test, BDD, CI và phần Sprint cuối |
 
 ## Cài đặt và chạy
 
@@ -65,4 +65,4 @@ Xem [báo cáo lỗi BUGGY](docs/BUG_REPORT.md). Mỗi lỗi cần bước tái 
 
 | Test | Công cụ | AI viết gì | Sai ở đâu | Em sửa thành | Commit |
 |---|---|---|---|---|---|
-| `test_contact_without_subject_shows_error` | ChatGPT | Tạo test gửi biểu mẫu liên hệ thiếu Subject | Chỉ kiểm lỗi đầu tiên có hiển thị, nên một lỗi khác cũng làm test xanh | Kiểm đúng nội dung `Subject is required` qua page object | Bản AI `164cc5c`, bản sửa ở commit kế tiếp |
+| `test_contact_without_subject_shows_error` | ChatGPT | Tạo test gửi biểu mẫu liên hệ thiếu Subject | Chỉ kiểm lỗi đầu tiên có hiển thị, nên một lỗi khác cũng làm test xanh | Kiểm đúng nội dung `Subject is required` qua page object | 164cc5c (AI draft), e7b7323 (review và fix)|

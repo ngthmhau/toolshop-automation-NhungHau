@@ -7,9 +7,9 @@ from playwright.sync_api import expect
 from pages.account_page import AccountPage  # noqa: F401
 from pages.home_page import HomePage  # noqa: F401
 
-# Open DevTools > Network on the home page and look at how the product list is loaded:
-#   PROD:   QUERY https://api.practicesoftwaretesting.com/products          (JSON body)
-#   BUGGY:  GET   https://api-with-bugs.../products?between=price,1&page=1
+# Open DevTools > Network on the home page to inspect the product-list request.
+# PROD uses a query request with a JSON body.
+# BUGGY uses a GET request with query parameters.
 # One regex catches both, and NOT /products/search or /products/{id}:
 PRODUCT_LIST = re.compile(r"/products(\?.*)?$")
 EMPTY_PAGE = {"current_page": 1, "data": [], "from": None, "last_page": 1,

@@ -4,7 +4,7 @@ class ProductPage(BasePage):
     def __init__(self, page):
         super().__init__(page)
         # TODO B1.3: name, unit_price, quantity, add_to_cart_button
-        # Find the data-test values with DevTools (F12) or: playwright codegen https://practicesoftwaretesting.com
+        # Find the data-test values using DevTools (F12) or Playwright codegen.
         self.name = page.get_by_test_id("product-name")
         self.unit_price = page.get_by_test_id("unit-price")
         self.quantity = page.get_by_test_id("quantity")
